@@ -83,6 +83,7 @@ email-spam-detection/
   src/
     config.py                   # Paths, dataset URLs, hyperparameters
     data_preprocessing.py       # clean_text, load_dataset
+    email_analysis.py           # SIEM-style header / IOC / auth / risk analysis
     train.py                    # Train, compare, tune, evaluate, save
     evaluate.py                 # Metrics, reports, confusion matrix, ROC
     predict.py                  # Single and batch prediction (CLI)
@@ -143,12 +144,15 @@ python -m src.predict --file emails.csv --output predictions.csv
 streamlit run app.py
 ```
 
-Then open the local URL shown in the terminal (usually http://localhost:8501). The dashboard loads the saved model from `models/` and does not retrain on startup. It has four pages:
+Then open the local URL shown in the terminal (usually http://localhost:8501). The dashboard loads the saved model from `models/` and does not retrain on startup. It has five pages, with a dark SOC console style:
 
+- **SOC Investigation (default):** upload a `.eml` / `.txt` file or paste a subject and body, and inspect the email like a SIEM alert. It shows a verdict card (SPAM/HAM, spam probability, threat score 0-100, risk level Low/Medium/High/Critical), the full headers table (From, To, Subject, Date, Message-ID, Return-Path, Received chain, Reply-To), heuristic authentication checks (SPF/DKIM/DMARC presence, Reply-To mismatch, display-name spoofing - clearly labelled as heuristics, no DNS lookup), body analysis with suspicious keywords highlighted and counted by category (urgency, prize, credential, payment), indicators of compromise (URLs, domains, IPv4 addresses, email addresses, attachments with counts and tables), top TF-IDF features with contribution bars, an analysis timeline, an expandable raw email view, and analyst actions (Mark as phishing, Add to blocklist, Export report as JSON/CSV). The action buttons are visual only and make no external calls. Sample emails are bundled at `data/sample_spam.eml` and `data/sample_ham.eml`; the page also supports deep links such as `?page=soc&sample=spam` and `?page=soc&sample=ham`.
 - **Single Prediction:** paste a subject and body, get Spam/Ham, the spam probability, an adjustable threshold, and the top TF-IDF features driving the decision.
 - **Batch Prediction:** upload a CSV, run predictions, download the labelled file.
 - **Model Performance:** test metrics, cross-validation comparison, confusion matrix and ROC curve.
 - **Dataset Exploration:** class balance, email length by class, most common words and word clouds.
+
+Screenshots of the live dashboard are in `screenshots/` (captured locally with headless Chromium from the running Streamlit app).
 
 ## Testing
 

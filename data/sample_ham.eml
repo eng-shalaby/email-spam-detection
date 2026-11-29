@@ -1,0 +1,22 @@
+From: Sarah Johnson <sarah.johnson@company.com>
+To: Mohamed Shalaby <mohamed.shalaby.eng@gmail.com>
+Reply-To: Sarah Johnson <sarah.johnson@company.com>
+Subject: Team meeting on Thursday - quarterly review
+Date: Thu, 27 Nov 2026 09:30:00 +0200
+Message-ID: <meeting-20261127-1042@company.com>
+Return-Path: <sarah.johnson@company.com>
+Received: from mail.company.com (10.0.4.12) by mx.gmail.com with ESMTP id m77si20261127;
+Authentication-Results: mx.gmail.com; spf=pass smtp.mailfrom=company.com; dkim=pass header.i=@company.com; dmarc=pass
+X-Mailer: Company Mail 2.1
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi Mohamed,
+
+I hope you are doing well. I am writing to confirm our team meeting on Thursday at 10:00 in room 204. We will review the quarterly results and plan the next sprint.
+
+Please bring your notes on the network monitoring dashboard and the incident response runbook. If you have any questions before the meeting, just reply to this email.
+
+Thanks,
+Sarah Johnson
+Network Operations Team
