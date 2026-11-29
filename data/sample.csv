@@ -1,0 +1,41 @@
+label,text,label_num
+ham,"Subject: meeting tomorrow
+Hi, can we meet tomorrow at 10am to discuss the project plan? Thanks, Sara",0
+ham,"Subject: invoice attached
+Please find the invoice for last month attached. Let me know if you have any questions.",0
+ham,"Subject: lunch on Friday
+Are you free for lunch on Friday? I booked a table near the office.",0
+ham,"Subject: report draft
+Here is the draft of the quarterly report. Please review the second section.",0
+ham,"Subject: holiday schedule
+The office will be closed next Monday for the public holiday.",0
+ham,"Subject: your order has shipped
+Your order has shipped and should arrive within three business days.",0
+ham,"Subject: team update
+The team meeting has been moved to Wednesday at 2pm in room 4.",0
+ham,"Subject: password reset
+You requested a password reset. Click the link in this email to continue.",0
+ham,"Subject: conference slides
+Attached are the slides from yesterday's conference presentation.",0
+ham,"Subject: welcome aboard
+Welcome to the team. Your first day orientation starts at 9am on Monday.",0
+spam,"Subject: congratulations you won
+Congratulations! You have won $1,000,000. Click here now to claim your prize before it expires!",1
+spam,"Subject: free money fast
+Make money fast from home. No experience needed. Earn $5000 per week guaranteed!",1
+spam,"Subject: urgent account verification
+Your account will be closed unless you verify your details now. Click the link and enter your password.",1
+spam,"Subject: cheap viagra online
+Buy cheap viagra online now. Huge discount, free shipping, no prescription needed.",1
+spam,"Subject: you are a winner
+You are a lucky winner! Claim your free iPhone today by entering your credit card details.",1
+spam,"Subject: limited time offer
+Limited time offer! Buy one get ten free. Act now before this amazing deal ends!",1
+spam,"Subject: inheritance claim
+Dear friend, you have inherited $10 million. Send your bank details to claim your fortune.",1
+spam,"Subject: work from home and earn
+Work from home and earn thousands every day. No skills required, start today!",1
+spam,"Subject: free gift card
+Get a free $500 gift card now. Just click here and complete a short survey.",1
+spam,"Subject: your loan approved
+Your loan has been approved. No credit check needed. Send your details now to receive cash.",1

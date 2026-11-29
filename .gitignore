@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Data and models (large files)
+data/raw/
+models/*.joblib
+results/*.png
+results/*.json
+
+# Keep these tracked despite the rules above (use git add -f if needed)
+!data/sample.csv
+!models/.gitkeep
+!results/.gitkeep
+
+# Streamlit
+.streamlit/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.log

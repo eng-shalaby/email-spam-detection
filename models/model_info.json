@@ -1,0 +1,37 @@
+{
+  "best_model": "linear_svm",
+  "best_params": {
+    "clf__estimator__C": "1.0"
+  },
+  "cv_results": {
+    "logistic_regression": {
+      "cv_f1_mean": 0.9590371173713494,
+      "cv_f1_std": 0.010327982772619673
+    },
+    "multinomial_nb": {
+      "cv_f1_mean": 0.9244824955768921,
+      "cv_f1_std": 0.009701012737978264
+    },
+    "linear_svm": {
+      "cv_f1_mean": 0.9743269006348404,
+      "cv_f1_std": 0.007118856599306654
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.9893719806763285,
+    "precision": 0.9800664451827242,
+    "recall": 0.9833333333333333,
+    "f1": 0.9816971713810316,
+    "roc_auc": 0.9994013605442177,
+    "support": {
+      "ham": 735,
+      "spam": 300
+    },
+    "n_test": 1035
+  },
+  "used_sample_fallback": false,
+  "dataset_path": "/home/hatch/workspace/email-spam-detection/data/raw/spam_ham_dataset.csv",
+  "n_train": 4136,
+  "n_test": 1035,
+  "training_seconds": 43.5
+}
